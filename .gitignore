@@ -1,0 +1,14 @@
+# Build output (Maven build ra thư mục nào?)
+???/
+
+# IDE (IntelliJ tạo thư mục gì? file đuôi gì? VS Code tạo thư mục gì?)
+???
+???
+
+# OS (macOS sinh file ẩn gì trong mỗi thư mục?)
+???
+
+# Secrets
+.env
+.env.*
+!.env.example
