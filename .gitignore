@@ -1,14 +1,40 @@
-# Build output (Maven build ra thư mục nào?)
-???/
+# ===== Gradle =====
+# Thư mục cache/metadata của Gradle trong project
+.gradle/
+# Output build: class đã biên dịch, file .jar, báo cáo test
+build/
+# Ngoại lệ: Gradle Wrapper PHẢI được commit để CI và người khác build cùng một phiên bản Gradle
+!gradle/wrapper/gradle-wrapper.jar
+# Thư mục build lồng trong src (nếu có) không phải output, giữ lại
+!**/src/main/**/build/
+!**/src/test/**/build/
 
-# IDE (IntelliJ tạo thư mục gì? file đuôi gì? VS Code tạo thư mục gì?)
-???
-???
+# ===== IntelliJ IDEA =====
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
 
-# OS (macOS sinh file ẩn gì trong mỗi thư mục?)
-???
+# ===== VS Code =====
+.vscode/
+# Extension Java của VS Code sinh thư mục bin/
+bin/
 
-# Secrets
+# ===== Eclipse =====
+.classpath
+.project
+.settings/
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+
+# ===== Log =====
+*.log
+logs/
+
+# ===== Secrets: không bao giờ commit, chỉ commit file mẫu =====
 .env
 .env.*
 !.env.example
