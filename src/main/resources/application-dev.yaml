@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: rbac-be
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/rbac}
+    username: ${DB_USERNAME:rbac}
+    password: ${DB_PASSWORD:rbac}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+server:
+  port: ${SERVER_PORT:8080}
