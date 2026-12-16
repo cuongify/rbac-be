@@ -13,9 +13,9 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.ResponseStatus;
 import org.springframework.web.bind.annotation.RestController;
 
-import com.canadan.rbac.dto.CreateUserRequest;
-import com.canadan.rbac.dto.UpdateUserRequest;
-import com.canadan.rbac.dto.UserResponse;
+import com.canadan.rbac.dto.user.CreateUserRequest;
+import com.canadan.rbac.dto.user.UpdateUserRequest;
+import com.canadan.rbac.dto.user.UserResponse;
 import com.canadan.rbac.service.UserService;
 
 import jakarta.validation.Valid;

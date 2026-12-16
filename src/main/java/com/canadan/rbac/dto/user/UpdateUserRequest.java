@@ -1,4 +1,4 @@
-package com.canadan.rbac.dto;
+package com.canadan.rbac.dto.user;
 
 import java.util.Set;
 

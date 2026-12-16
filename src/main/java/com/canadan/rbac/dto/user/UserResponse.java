@@ -1,4 +1,4 @@
-package com.canadan.rbac.dto;
+package com.canadan.rbac.dto.user;
 
 import java.time.OffsetDateTime;
 import java.util.Set;
