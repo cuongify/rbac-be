@@ -20,7 +20,8 @@ import com.canadan.rbac.service.UserService;
 
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
-
+// Annotation đặt điều kiện phải thoả trước khi phương thức được chạy
+import org.springframework.security.access.prepost.PreAuthorize;
 @RestController
 @RequestMapping("/api/users")
 @RequiredArgsConstructor
@@ -29,28 +30,33 @@ public class UserController {
     private final UserService userService;
 
     @GetMapping
+    @PreAuthorize("hasAuthority('user:read')")
     public List<UserResponse> findAll() {
         return userService.findAll();
     }
 
     @GetMapping("/{id}")
+    @PreAuthorize("hasAuthority('user:read')")
     public UserResponse findById(@PathVariable Long id) {
         return userService.findById(id);
     }
 
     @PostMapping
     @ResponseStatus(HttpStatus.CREATED)
+    @PreAuthorize("hasAuthority('user:create')")
     public UserResponse create(@Valid @RequestBody CreateUserRequest request) {
         return userService.create(request);
     }
 
     @PutMapping("/{id}")
+    @PreAuthorize("hasAuthority('user:update')")
     public UserResponse update(@PathVariable Long id,
                                @Valid @RequestBody UpdateUserRequest request) {
         return userService.update(id, request);
     }
 
     @DeleteMapping("/{id}")
+    @PreAuthorize("hasAuthority('user:delete')")
     @ResponseStatus(HttpStatus.NO_CONTENT)
     public void delete(@PathVariable Long id) {
         userService.delete(id);

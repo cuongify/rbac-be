@@ -10,12 +10,14 @@ import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.security.web.SecurityFilterChain;
 import org.springframework.security.web.authentication.HttpStatusEntryPoint;
 import org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter;
-
 import com.canadan.rbac.security.JwtAuthenticationFilter;
-
 import lombok.RequiredArgsConstructor;
 
+// Cho phép dùng @PreAuthorize, @PostAuthorize trên các phương thức
+import org.springframework.security.config.annotation.method.configuration.EnableMethodSecurity;
+
 @Configuration // Thông class config
+@EnableMethodSecurity   // ← THÊM DÒNG NÀY. Thiếu nó, mọi @PreAuthorize bị bỏ qua trong im lặng
 @RequiredArgsConstructor
 public class SecurityConfig {
     private final JwtAuthenticationFilter jwtAuthenticationFilter;
