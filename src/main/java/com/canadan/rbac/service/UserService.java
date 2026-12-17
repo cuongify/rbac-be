@@ -11,9 +11,9 @@ import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 import org.springframework.web.server.ResponseStatusException;
 
-import com.canadan.rbac.dto.CreateUserRequest;
-import com.canadan.rbac.dto.UpdateUserRequest;
-import com.canadan.rbac.dto.UserResponse;
+import com.canadan.rbac.dto.user.CreateUserRequest;
+import com.canadan.rbac.dto.user.UpdateUserRequest;
+import com.canadan.rbac.dto.user.UserResponse;
 import com.canadan.rbac.entity.Role;
 import com.canadan.rbac.entity.User;
 import com.canadan.rbac.repository.RoleRepository;
