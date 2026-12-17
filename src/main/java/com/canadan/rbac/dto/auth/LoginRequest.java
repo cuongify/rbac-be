@@ -1,4 +1,4 @@
-package com.canadan.rbac.dto.login;
+package com.canadan.rbac.dto.auth;
 
 import lombok.Getter;
 import jakarta.validation.constraints.NotBlank;
